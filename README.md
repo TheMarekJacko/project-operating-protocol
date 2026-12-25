@@ -1,6 +1,6 @@
 <div align="center">
 
-# POP — Project Operating Protocol
+# POP - Project Operating Protocol
 
 **v0.1.0 · BETA**
 
