@@ -1,6 +1,6 @@
 # Project Operating Protocol — 0.1.0
 
-Status: early adoption, 2026-12-25. This is a normative contract for adopters, not a claim of certified behavior. MUST denotes a requirement; SHOULD denotes a default that may be adapted with documented rationale.
+Status: BETA, 2026-12-25. This is a normative contract for adopters, not a claim of certified behavior. MUST denotes a requirement; SHOULD denotes a default that may be adapted with documented rationale.
 
 ## Principles
 Session is disposable. Project intelligence is persistent.
