@@ -4,16 +4,15 @@
 
 **v0.1.0 · BETA**
 
-### Intelligence should compound, not reset.
+</div>
 
-An open operating protocol for persistent project intelligence<br>
-and continuity of human–AI collaboration.
+![POP — Intelligence should compound, not reset.](Persistent%20Intelligence%2C%20Open%20Hand.png)
+
+<div align="center">
 
 [Get started](INSTALL.md) · [Read the protocol](PROTOCOL.md) · [Acceptance tests](ACCEPTANCE.md)
 
 </div>
-
-![POP — Intelligence should compound, not reset.](Persistent%20Intelligence%2C%20Open%20Hand.png)
 
 ---
 
