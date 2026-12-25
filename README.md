@@ -13,7 +13,7 @@ and continuity of human–AI collaboration.
 
 </div>
 
-<!-- POP HERO: upload the approved concept as pop-hero.png at repository root; then replace this comment with the image block in the launch package. -->
+![POP — Intelligence should compound, not reset.](Persistent%20Intelligence%2C%20Open%20Hand.png)
 
 ---
 
