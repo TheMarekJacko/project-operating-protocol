@@ -12,6 +12,8 @@
 
 [Get started](INSTALL.md) · [Read the protocol](PROTOCOL.md) · [Acceptance tests](ACCEPTANCE.md)
 
+[Website](https://project-operating-protocol.vercel.app) · [Watch the film](https://www.youtube.com/watch?v=KlUN8y0WMaE)
+
 </div>
 
 ---
